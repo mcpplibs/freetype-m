@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/freetype) 中作为 `freetype` feature 统一维护（`import mcpplibs.mwrap.freetype;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # freetype
 
 > 通过 C++23 模块使用 FreeType 2（可移植的字体引擎）。
