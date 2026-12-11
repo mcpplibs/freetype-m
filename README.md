@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/freetype) as the `freetype` feature (`import mcpplibs.mwrap.freetype;`). This repository and its published packages stay as they are and get no new releases.
+
 # freetype
 
 > FreeType 2, the portable font engine, through C++23 modules.
